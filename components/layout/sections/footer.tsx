@@ -75,7 +75,7 @@ export default function Footer()
         >
             <header className="footer-header flex items-baseline justify-between mb-space-6">
                 <p className="label-small">Contact</p>
-                <p className="label-small">Open to senior frontend roles</p>
+                <p className="label-small">Open to senior full-stack roles</p>
             </header>
 
             <a

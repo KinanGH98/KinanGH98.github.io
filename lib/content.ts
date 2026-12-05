@@ -2,8 +2,8 @@ export const profile = {
     name: 'Ahmed Kinan Ghbash',
     shortName: 'Kinan',
     initials: 'KG',
-    role: 'Senior Front-End Developer',
-    roleStack: ['React', 'Next.js', 'TypeScript'],
+    role: 'Senior Full-Stack Developer',
+    roleStack: ['Next.js', 'TypeScript', '.NET', 'PostgreSQL'],
     location: 'Aleppo, Syria',
     email: 'kinangh98@gmail.com',
 };
@@ -16,17 +16,22 @@ export const nav = [
 
 export const aboutCopy = {
     currently:
-        'Frontend developer, deputy CTO, and DevOps across multiple production projects.',
+        'Senior full-stack developer and team lead at QMIND Tech, also running our deployment infrastructure.',
     stack: [
         'React',
         'Next.js (App Router, RSC)',
         'TypeScript',
+        'ASP.NET Core (.NET 10)',
+        'EF Core',
+        'PostgreSQL',
+        'CQRS (MediatR)',
+        'xUnit · Vitest · Playwright',
         'Tailwind',
         'TanStack Query',
         'SignalR',
-        'next-intl',
+        'Claude & OpenAI APIs',
+        'Docker · GitLab CI/CD · Coolify',
         'Three.js / R3F',
-        'GSAP',
         'Tauri',
         'Unity / C#',
     ],
