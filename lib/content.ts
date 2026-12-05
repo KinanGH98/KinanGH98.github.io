@@ -43,7 +43,7 @@ export const socials: {label: string; href: string}[] = [
     {label: 'LinkedIn', href: 'https://www.linkedin.com/in/kinan-ghbash'},
     {
         label: 'Resume',
-        href: 'https://drive.google.com/file/d/1kfYk9ImsiMeGEELnQl9HlMLwHB0fNY_l/view?usp=sharing',
+        href: 'https://drive.google.com/file/d/1T22cSlUnl650l5YbuEjakFQLJ68m9gqw/view?usp=sharing',
     },
     {label: '+963 940 254 464', href: 'https://wa.me/963940254464'},
 ];
