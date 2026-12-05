@@ -1,6 +1,6 @@
 Kinan Portfolio                                                                                                                                                                                                  
                                                                                                                                                                                                                    
-Personal portfolio for **Ahmed Kinan Ghbash** — Senior Front-End Developer based in Aleppo, Syria.                                                                                                                 
+Personal portfolio for **Ahmed Kinan Ghbash** — Senior Full-Stack Developer based in Aleppo, Syria.                                                                                                                 
                                                                                                                                                                                                                    
 Live at <https://kinangh98.github.io>.                                                                                                                                                                             
                                                                                                                                                                                                                    

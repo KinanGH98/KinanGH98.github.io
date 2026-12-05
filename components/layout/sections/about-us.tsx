@@ -141,15 +141,17 @@ export default function About()
 
                     <div className="space-y-space-4 font-body text-body text-ink">
                         <p className="about-paragraph">
-                            I&apos;m a senior frontend engineer based in Aleppo, Syria,
-                            focused on scalable web architecture with React, Next.js, and
-                            TypeScript. Over the past two years I&apos;ve shipped{" "}
+                            I&apos;m a senior full-stack developer based in Aleppo, Syria.
+                            I build web products from the database to the UI, with
+                            ASP.NET Core and PostgreSQL on the backend and React, Next.js
+                            and TypeScript on the frontend, and I take them through
+                            testing, CI/CD and deployment. At QMIND Tech I&apos;ve worked on{" "}
                             <span className="text-purple-loud font-semibold">
-                                12 production systems
+                                20+ production projects
                             </span>{" "}
-                            — government platforms, enterprise ERPs, and developer-facing
-                            SaaS — often driving the architecture as the sole frontend lead,
-                            and most recently managing a team of five.
+                            — multi-tenant CRMs with double-entry accounting, SaaS
+                            products, ERPs and government platforms — and I lead a team
+                            of five.
                         </p>
                         <p className="about-paragraph">
                             My background in{" "}
@@ -161,10 +163,10 @@ export default function About()
                             and led a studio of four, building a 2D platformer in Unity and
                             C#; our playable demo released on Steam to positive reception
                             from players and content creators alike. That same care now goes
-                            into custom RBAC and access-control systems, real-time data flow,
-                            and multilingual platforms with native RTL. I own DevOps
-                            end-to-end — from server provisioning and CI/CD pipelines to the
-                            infrastructure that keeps every project I ship online.
+                            into multi-tenant APIs, accounting ledgers, access-control
+                            systems, AI agents and bilingual Arabic/English interfaces.
+                            I also run our deployment infrastructure, from the servers and
+                            CI/CD pipelines to the DNS and CDN.
                         </p>
                     </div>
 

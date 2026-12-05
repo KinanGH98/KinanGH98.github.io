@@ -21,30 +21,30 @@ const bodyFont = Hanken_Grotesk({
 
 export const metadata: Metadata = {
     metadataBase: new URL('https://kinangh98.github.io'),
-    title: 'Ahmed Kinan Ghbash — Senior Front-End Developer',
+    title: 'Ahmed Kinan Ghbash — Senior Full-Stack Developer',
     description:
-        'Senior frontend engineer building multilingual, large-scale web platforms in React, Next.js, and TypeScript. Based in Aleppo, Syria.',
+        'Senior full-stack developer building bilingual web platforms with ASP.NET Core, PostgreSQL, React, Next.js and TypeScript. Based in Aleppo, Syria.',
     authors: [{name: 'Ahmed Kinan Ghbash'}],
     creator: 'Ahmed Kinan Ghbash',
     openGraph: {
-        title: 'Ahmed Kinan Ghbash — Senior Front-End Developer',
+        title: 'Ahmed Kinan Ghbash — Senior Full-Stack Developer',
         description:
-            'Multilingual web platforms in React, Next.js, TypeScript — government, enterprise, and SaaS.',
+            'Full-stack web platforms in .NET, PostgreSQL and Next.js — CRMs, SaaS, ERPs and government systems.',
         url: 'https://kinangh98.github.io',
         siteName: 'Ahmed Kinan Ghbash',
         type: 'website',
         images: [
             {
                 url: '/images/open-graph-image.jpg',
-                alt: 'Ahmed Kinan Ghbash — Senior Front-End Developer',
+                alt: 'Ahmed Kinan Ghbash — Senior Full-Stack Developer',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Ahmed Kinan Ghbash — Senior Front-End Developer',
+        title: 'Ahmed Kinan Ghbash — Senior Full-Stack Developer',
         description:
-            'Multilingual web platforms in React, Next.js, TypeScript — government, enterprise, and SaaS.',
+            'Full-stack web platforms in .NET, PostgreSQL and Next.js — CRMs, SaaS, ERPs and government systems.',
         images: ['/images/open-graph-image.jpg'],
     },
     robots: {index: true, follow: true},
