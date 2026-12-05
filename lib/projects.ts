@@ -51,7 +51,7 @@ export const projects: Project[] = [
     {
         id: 'al-amal-crm',
         title: 'Al-Amal CRM',
-        oneLiner: 'Multi-company CRM and double-entry accounting for a holding group.',
+        oneLiner: 'Multi-company CRM and accounting system for a holding group.',
         role: 'Sole developer — backend and frontend',
         year: '2026',
         stack: [
@@ -65,7 +65,7 @@ export const projects: Project[] = [
             'next-intl',
         ],
         blurb:
-            'CRM and accounting for a holding group and its companies: clients, projects, tasks, payroll, invoicing, expenses and consolidated financial reports, in Arabic (RTL) and English. I built it alone, backend and frontend. The API is multi-tenant: every request names its company, every company-owned record is filtered automatically, and each company gets its own chart of accounts, picked by its line of business. Invoices, payments, expenses and salaries all post to a double-entry ledger whose entries can be reversed but never edited; an issued invoice can only be withdrawn, and its number is never reused. On top of the ledger sit the trial balance, income statement and balance sheet, plus group-wide reports that add up every company. Past records come in through an Excel import with a dry run that writes nothing, then an all-or-nothing commit that can be reverted. Invoices download as English or Arabic PDFs. The API has 102 endpoints in vertical-slice CQRS, covered by 1,100+ integration tests against throwaway PostgreSQL databases; the frontend has 1,600+ tests.',
+            'CRM and accounting for a holding group and its companies: clients, projects, tasks, payroll, invoicing, expenses and consolidated financial reports, in Arabic (RTL) and English. I built it alone, backend and frontend. The API is multi-tenant: every request names its company, every company-owned record is filtered automatically, and each company gets its own chart of accounts, picked by its line of business. Invoices, payments, expenses and salaries all post to a ledger whose entries can be reversed but never edited; an issued invoice can only be withdrawn, and its number is never reused. On top of the ledger sit the trial balance, income statement and balance sheet, plus group-wide reports that add up every company. Past records come in through an Excel import with a dry run that writes nothing, then an all-or-nothing commit that can be reverted. Invoices download as English or Arabic PDFs. The API has 102 endpoints in vertical-slice CQRS, covered by 1,100+ integration tests against throwaway PostgreSQL databases; the frontend has 1,600+ tests.',
         category: 'app',
         images: [
             '/images/projects/al-amal-crm/al-amal-crm-1.jpg',

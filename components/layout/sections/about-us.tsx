@@ -148,10 +148,8 @@ export default function About()
                             testing, CI/CD and deployment. At QMIND Tech I&apos;ve worked on{" "}
                             <span className="text-purple-loud font-semibold">
                                 20+ production projects
-                            </span>{" "}
-                            — multi-tenant CRMs with double-entry accounting, SaaS
-                            products, ERPs and government platforms — and I lead a team
-                            of five.
+                            </span>: CRMs, accounting systems, SaaS products, ERPs and
+                            government platforms.
                         </p>
                         <p className="about-paragraph">
                             My background in{" "}
@@ -163,7 +161,7 @@ export default function About()
                             and led a studio of four, building a 2D platformer in Unity and
                             C#; our playable demo released on Steam to positive reception
                             from players and content creators alike. That same care now goes
-                            into multi-tenant APIs, accounting ledgers, access-control
+                            into multi-tenant APIs, accounting systems, access-control
                             systems, AI agents and bilingual Arabic/English interfaces.
                             I also run our deployment infrastructure, from the servers and
                             CI/CD pipelines to the DNS and CDN.

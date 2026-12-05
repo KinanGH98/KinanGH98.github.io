@@ -16,7 +16,7 @@ export const nav = [
 
 export const aboutCopy = {
     currently:
-        'Senior full-stack developer and team lead at QMIND Tech, also running our deployment infrastructure.',
+        'Senior full-stack developer at QMIND Tech, also running our deployment infrastructure.',
     stack: [
         'React',
         'Next.js (App Router, RSC)',
